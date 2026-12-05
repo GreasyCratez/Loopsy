@@ -1,0 +1,28 @@
+{
+  "name": "Loopsy",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Lpsy",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Loopsy",
+  "knobs": [
+    { "parameter": 12, "label": "Rec Dub" },
+    { "parameter": 3, "label": "Mod A" },
+    { "parameter": 4, "label": "Stabilty" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 13, "label": "Play Stp" },
+    { "parameter": 5, "label": "Mod B" },
+    { "parameter": 2, "label": "Repeats" }
+  ],
+  "file32": "VST/loopsy-arm32.so",
+  "file64": "VST/loopsy-arm64.so",
+  "description": "Modifier looper in the style of the Blooper pedal: eight undo layers, NORM / ADD / SAMP modes, twelve modifiers that bend the play head or print into the loop, Stability tape ageing, ramping dip switches and a circuit-bent BENT page. Knob values sit on the pedal's own MIDI CC values.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}
