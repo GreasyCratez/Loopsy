@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "loopsy",
+  "kind": "effect",
+  "style": "glitch-performance",
+  "family": "Loop",
+  "tags": ["looper", "tape", "lo-fi", "performance", "pedal-style"],
+  "clap": ["audio-effect", "delay", "glitch", "stereo"],
+  "vst3": "Fx|Delay"
+}

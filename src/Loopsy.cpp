@@ -12,7 +12,8 @@
 //     and fire on that exact frame (the block is split there),
 //   * a small screen thread (Live Screen, on by default) shows the loop state, the layer stack and the loop position on
 //     the touch screen. It sleeps for the first 1.5 s after loading, sends only values that changed, at most about 16
-//     times a second, and never touches the engine. Turn Live Screen off to make Loopsy fully silent towards the host.
+//     times a second, and never touches the engine. Turn Live Screen off to make Loopsy silent towards the
+//     host, except for the report of the knobs after a preset pick (gc_preset_report.h).
 //
 // Threads: process() is the only code that touches the engine. prepare()/reset() may arrive on another thread while
 // process() runs (host contract), so they only raise flags; the work happens at the start of the next block.
@@ -21,6 +22,7 @@
 // knob values are the pedal's own CC values (docs/CC-MAP.md).
 
 #include "mpc_plugin.h"
+#include "gc_preset_report.h"   // the MPC's knobs follow a preset pick
 #include "loop_engine.h"
 #include "loopsy_params.h"
 
@@ -134,7 +136,7 @@ public:
         info.name = "Loopsy";
         info.vendor = "GreasyCratez";
         info.uniqueId = MPC_FOURCC('L', 'p', 's', 'y');
-        info.version = 100;            // 0.1.0
+        info.version = 1010;
         info.isInstrument = false;
         info.numInputs = 2;
         info.numOutputs = 2;
@@ -500,4 +502,4 @@ private:
     bool quit_ = false;
 };
 
-MPC_PLUGIN_ENTRY(Loopsy)
+GC_PLUGIN_ENTRY(Loopsy)
