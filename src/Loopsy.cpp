@@ -136,7 +136,7 @@ public:
         info.name = "Loopsy";
         info.vendor = "GreasyCratez";
         info.uniqueId = MPC_FOURCC('L', 'p', 's', 'y');
-        info.version = 1010;
+        info.version = 1020;
         info.isInstrument = false;
         info.numInputs = 2;
         info.numOutputs = 2;
