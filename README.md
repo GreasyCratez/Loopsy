@@ -119,6 +119,7 @@ From [tested.json](tested.json):
 | 0.1.0 | MPC Key 61 | 3.10.1.12 | 2026-12-05 |
 | 0.1.1 | MPC Key 61 | 3.10.1.12 | 2026-12-12 |
 | 0.1.2 | MPC Key 61 | 3.11.0.12 | 2026-12-20 |
+| 0.2.0 | MPC Key 61 | 3.11.0.12 | 2026-12-22 |
 
 The 0.1.2 files were tested on the MPC Key 61 (MPC OS 3.11.0.12) on 2026-12-20 while still numbered 0.1.1; only the version number changed after that test.
 
@@ -151,6 +152,7 @@ MIT ([LICENSE](LICENSE)), Copyright (c) 2026 GreasyCratez.
 
 ## Changes
 
+* **0.2.0** (2026-12-22): the PEDAL and HIDDEN pages in 3D: the pedal, its front edge, a glass LOOP WINDOW and the hidden-options panel on a wooden desk, bigger print, glass value windows. Sound, parameters, Q-Links unchanged.
 * **0.1.2** (2026-12-20): BENT page: the Greasy.wtf mark replaces the old crate logo. Sound, parameters, Q-Links unchanged.
 * **0.1.1** (2026-12-12): picking a preset in the MPC's PRESET menu now moves the knobs on the screen to the preset's values. Before, the sound changed but the knobs kept showing the old settings. Sound and parameters unchanged.
 * **0.1.0** First release.
